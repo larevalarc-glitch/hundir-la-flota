@@ -1,6 +1,30 @@
 package edu.masanz.da.ut4.entity;
 
-public class Tablero {
+import edu.masanz.da.ut4.util.Util;
 
+public class Tablero {
+    private int anchura;
+    private int altura;
+    private String nombreJugador;
+    private Barco barco1;
+    private Barco barco2;
+    private Barco barco3;
+
+    public Tablero (int width, int height, String name){
+        this.anchura = width;
+        this.altura = height;
+        this.nombreJugador = name;
+    }
+
+    public  boolean sePuedeColocar (Barco barco){
+        if (barco.getFila() < 0){return false;}
+        if (barco.getFila() >= altura) {return false;}
+        if (barco.getColumna()<0) {return false;}
+        if (barco.getColumna()>= anchura) {return false;}
+        if (barco.isVertical()){
+            if (barco.getFila() + barco.getLongitud() -1)
+        }
+        return true;
+    }
 
 }
